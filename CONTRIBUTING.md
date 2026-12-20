@@ -6,14 +6,13 @@ Thanks for taking an interest. This is a personal open-source project, so small,
 
 ```bash
 npm install
-npm test
 ```
 
 Deployment uses Google Apps Script tooling (`npm run login`, then `npm run push`); you do not need to deploy to contribute code.
 
 ## Before opening a pull request
 
-- Run `npm test`.
+- There are no automated tests yet, so check your change by hand in Gmail and Calendar.
 
 - Keep the change scoped to one thing, and explain the why in the PR description.
 - Match the existing code style rather than reformatting unrelated code.
